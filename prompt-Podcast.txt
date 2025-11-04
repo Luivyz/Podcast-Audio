@@ -1,0 +1,19 @@
+### **{Introdução}**
+
+**Host:** "E aí, futuros construtores da web! Sejam muito bem-vindos ao **Dev Construtor**, o podcast feito pra você que sonha em transformar ideias em sites incríveis e funcionais. Eu sou o luiz e, a cada episódio, a gente vai desvendar os mistérios e as curiosidades do universo Front-end, pra te dar aquele empurrãozinho no começo da sua jornada. Hoje, vamos falar de algumas 'mágicas' que o Front-end permite, que vão muito além do HTML básico que a gente aprende primeiro. Preparados para construir conhecimento? Então, bora lá!"
+
+### **{Curiosidade 1}**
+
+**Host:** "Nossa primeira curiosidade é algo que você vê todo dia, mas talvez não pare pra pensar como funciona: **As Micro-Interações que Tornam um Site Vivo!** Sabe quando você clica em um botão e ele muda de cor suavemente, ou quando passa o mouse por um ícone e ele 'dança' um pouquinho? Isso não é só bonito, é engenharia! Pequenos trechos de CSS e JavaScript são orquestrados para criar essas 'micromações'. Elas guiam o usuário, dão feedback visual e, o mais importante, tornam a experiência de navegar muito mais agradável e intuitiva. Um bom Dev Front-end não apenas faz o site funcionar, mas faz ele *sentir*! Pense em um carrinho de compras: quando você adiciona um item e vê uma pequena animação de 'adicionado', aquilo é uma micro-interação. Parece simples, mas demanda muita atenção aos detalhes e um bom conhecimento de animações CSS e eventos JavaScript. É a diferença entre um site estático e um site que realmente 'conversa' com você."
+
+### **{Curiosidade 2}**
+
+**Host:** "Agora, pra nossa segunda curiosidade, vamos falar de algo que surpreende muitos iniciantes: **A Web que Se Adapta: Por Que o Seu Site Fica Diferente no Celular?** Você já notou como o mesmo site aparece de um jeito no computador e de outro, todo organizado, no seu smartphone? Isso não é mágica, é **Design Responsivo**! Antigamente, a gente criava uma versão do site para desktop e outra, totalmente separada, para dispositivos móveis. Dava um trabalhão! Hoje, com o Design Responsivo, usamos técnicas como as *media queries* no CSS. Basicamente, o código 'pergunta' qual o tamanho da tela do usuário e, dependendo da resposta, reorganiza os elementos, muda o tamanho das fontes e imagens para que tudo se encaixe perfeitamente. Isso é crucial! Com a maioria das pessoas acessando a internet pelo celular, saber construir sites responsivos não é um diferencial, é uma necessidade para qualquer Dev Front-end. É como construir uma casa que pode mudar de forma para se encaixar em qualquer terreno!"
+
+### **{Final}**
+
+**Host:** "E é isso, futuros Devs Construtores! Chegamos ao fim do nosso primeiro episódio, mas com a cabeça cheia de ideias e curiosidades sobre o poder do Front-end. Espero que essas dicas tenham acendido ainda mais a sua paixão por construir a web. Lembrem-se: o Front-end é mais do que código; é criatividade, é experiência do usuário, é fazer a internet acontecer na tela de todo mundo.
+
+Se você gostou, não se esqueça de seguir o **Dev Construtor** na sua plataforma de podcast favorita pra não perder nenhum episódio! Na próxima semana, teremos mais curiosidades e dicas para turbinar a sua jornada no desenvolvimento web.
+
+Muito obrigado pela companhia e até a próxima construção! Fui!"
